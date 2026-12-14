@@ -1,0 +1,2 @@
+https://eel.is/c++draft/libraryindex
+`[${Array.from(new Set(Array.prototype.map.call(document.querySelectorAll(".indexitems:not(:has(.indexitems .texttt),:has(>a[href^=\"text.encoding.id\"])) .texttt:not(:has(i))"),x=>x.textContent).filter(x=>(!x.startsWith("_") && !/[<>:()-]|operator/.test(x))))).sort(u,v => u.length < v.length).map(x=>`"${x}"`).join(",")}]`
