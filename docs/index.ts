@@ -57,7 +57,7 @@ if(twos.length === 0 || threes.length === 0){
             let val = inputel.value;
             if(val.startsWith("std::")) val = val.slice(5);
             let ent: HTMLElement;
-            if(val === "giveup" || symset.has(val)){
+            if(val === "giveup" || (val.includes(promptw) && symset.has(val))){
                 if(val === "giveup"){
                     historyel.prepend(ent = hentry(`${promptw}: ${syms.find(s => s.includes(promptw))}`,"giveup"));
                 }else{

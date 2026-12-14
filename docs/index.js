@@ -61,7 +61,7 @@ else {
             if (val.startsWith("std::"))
                 val = val.slice(5);
             let ent;
-            if (val === "giveup" || symset.has(val)) {
+            if (val === "giveup" || (val.includes(promptw) && symset.has(val))) {
                 if (val === "giveup") {
                     historyel.prepend(ent = hentry(`${promptw}: ${syms.find(s => s.includes(promptw))}`, "giveup"));
                 }
