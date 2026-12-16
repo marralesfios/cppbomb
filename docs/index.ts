@@ -54,7 +54,6 @@ inputel.addEventListener("keydown",(e) => {
     if(e.key === "Enter"){
         let val = inputel.value;
         if(val.length === 0) return;
-        if(val.startsWith("std::")) val = val.slice(5);
         let ent: HTMLElement;
         if(val === "giveup" || (val.includes(promptw) && symset.has(val))){
             let answeri: number;
