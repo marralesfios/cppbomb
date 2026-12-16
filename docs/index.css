@@ -32,6 +32,12 @@ body{
             }
             color: red;
         }
+        &.used{
+            &::before{
+                content: "🔁 ";
+            }
+            color: #fc810d;
+        }
         &.giveup{
             &::before{
                 content: "🤷 ";
